@@ -30,3 +30,7 @@
 - 後續每次更新均保留歷次失敗、修復與驗收證據。
 
 [回到里程碑索引](README.md) · [最新開發狀態](../DEVELOPMENT-STATUS.md) · [G1 閘門](G1.md)
+
+## 2026-11-29 Asia/Taipei｜PLAYTEST-04 整合檢查
+
+BALANCE-09 保留歷史 32/32 及 Owner 初資體驗確認，長期生存及正式里程碑依整合驗收與核准。 [版本與證據](../playtest/PLAYTEST-04-INTEGRATED-REVIEW-01.md)。

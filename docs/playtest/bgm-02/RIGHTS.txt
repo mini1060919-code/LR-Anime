@@ -1,0 +1,24 @@
+LR-Anime 音樂來源與工具紀錄
+
+素材來源
+曲譜、旋律、節奏、合成音色與環境音均由 generate_bgm.py 為本專案生成。
+音色由振盪器、包絡、濾波及固定種子的程序化噪音構成。
+外部音樂錄音、音色庫、取樣、商業曲譜、人聲及付費 AI API 使用量均為零。
+
+工具
+Python 3.12.14（Python Software Foundation License）
+https://docs.python.org/3/license.html
+NumPy 2.3.5（BSD 3-Clause）
+https://numpy.org/doc/stable/license.html
+FFmpeg 7.1.5-0+deb13u1（FFmpeg 依建置選項採 LGPL 或 GPL）
+https://ffmpeg.org/legal.html
+libvorbis（Xiph.Org BSD-style 授權）
+https://xiph.org/licenses/bsd/
+本包附生成與驗證原始碼及輸出音檔，未隨附上述工具的執行檔。
+
+流轉狀態
+本輪 Owner 已確認前次五首試聽風格與品質（OWNER_ACCEPTED），並批准
+全長製作與本機隔離接線。全長與整合人工驗收待完成。
+
+MP3 備援由同一 WAV 以 LAME（LGPL）編碼。
+https://lame.sourceforge.io/license.txt

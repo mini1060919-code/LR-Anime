@@ -246,3 +246,7 @@ Owner 已實際啟動本地試玩並提交兩張遊戲截圖，回報 P0 教學�
 **新 GPT 首讀**：[PLAYTEST-03 Owner 原始回饋](playtest/PLAYTEST-03-OWNER-REVIEW-20261125.md)、[PLAYTEST-03 分批修正/驗收](playtest/PLAYTEST-03-ACTION-PLAN-AND-ACCEPTANCE.md)、[NEW-GPT-PLAYTEST-03-HANDOFF](playtest/NEW-GPT-PLAYTEST-03-HANDOFF.md)，再讀原始 MASTER-PLAN、A～E、M0～M11、G1。需先核 Owner 試玩 ZIP 是否含歷史建築補丁與 PT02-06 候選；未證明不宣告修好。
 
 本次文件-only 提案，無遊戲程式修改或新測試；保留 G1 **NO-GO**、D-ART 64 VISUAL_PASSED／0 APPROVED、v4/v5/v6 真實存檔保護。下一工作 **PLAYTEST-03-ROOTCAUSE-01**（唯讀根因與分批修正提案）；程式修復需 Owner 另行授權。
+
+## 2026-11-29 Asia/Taipei｜PLAYTEST-04 整合檢查
+
+累積候選含平衡、三態選單、建築、角色、參謀與 BGM。完整回歸及人工判定依整合驗收紀錄。G1 NO-GO。 [版本與證據](playtest/PLAYTEST-04-INTEGRATED-REVIEW-01.md)。
