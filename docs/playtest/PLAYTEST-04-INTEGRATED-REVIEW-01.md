@@ -57,3 +57,9 @@ D-ART 64/64 VISUAL_PASSED、0/64 APPROVED。澪 `pset.chr_asagiri_mio.standard.v
 ## 治理
 
 PR #10、#12、#25、#26 讀回均為 Open Draft、未合併。PLAYTEST-04 文件分支以 #26 Head 為基準，僅追加文件。原正式里程碑順序保留。G1 Owner 決策準備須待完整回歸和人工驗收證據，合併另行決定。
+
+## 文件分支讀回與中途證據
+
+44 項整合 E2E 的原程序仍執行中。本次推送快照讀到 **25 PASS**，音訊組 3/3、存檔與 Smoke 組 4/4、介面組 16/16 已終局。其餘分組終局依原 log。Unit 中保留 v4/v5/v6 與未知版本拒寫。Linux 等效啟動器已核驗 Windows 包解壓位元組、HTTP 及停止。Owner Windows 人工判定仍 PENDING。
+
+私人備份把可驗證工作區檔案與版本總清冊交付至先前確認的私人資料夾。完整測試終局 ZIP 待原程序結案。角色權利查核見 [個別缺項](PLAYTEST-04-ART-RIGHTS-GAPS.md)。
