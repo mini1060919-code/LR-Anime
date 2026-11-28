@@ -267,3 +267,7 @@ Draft PR #10，治理前次提交 `0d14d9e574b9a70cba9bdb0d9a18e769c65085f2`。B
 - P2 PT02-07：背景音樂構想保留。
 - 舊隔離候選 701/701／Playwright 24/24 等數字是歷史測試，不代表本輪已修復。
 - 原始 A～E/M0～M11 順序不變；NEXT=PLAYTEST-03-ROOTCAUSE-01（唯讀），不得擅動正式分支及玩家存檔。
+
+## 2026-11-29 Asia/Taipei｜PLAYTEST-04 整合檢查
+
+累積候選含平衡、三態選單、建築、角色、參謀與 BGM。完整回歸及人工判定依整合驗收紀錄。G1 NO-GO。 [版本與證據](playtest/PLAYTEST-04-INTEGRATED-REVIEW-01.md)。

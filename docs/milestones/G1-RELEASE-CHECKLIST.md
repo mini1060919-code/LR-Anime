@@ -250,3 +250,7 @@ API 直接證據：develop 分支摘要 HTTP 200，兩項 checks 強制範圍 ev
 - [ ] 後續 #1→#2→#4→#3→#5→#6→一次性統一候選逐段獨立授權／驗收。沒有任何自動延伸授權。
 
 **NO-GO；查核完成≠合併許可。下一工作 G1-OWNER-DECISION-01，等待新證據才啟動下一治理任務；並行 B-04。**
+
+## 2026-11-29 Asia/Taipei｜PLAYTEST-04 整合檢查
+
+待取得候選完整回歸終局、Owner Windows 判定、獨立合併決策與分支保護及部署隔離證據。G1 NO-GO。 [版本與證據](../playtest/PLAYTEST-04-INTEGRATED-REVIEW-01.md)。

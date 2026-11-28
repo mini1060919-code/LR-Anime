@@ -229,3 +229,7 @@ Draft PR #10，治理前次提交 `0d14d9e574b9a70cba9bdb0d9a18e769c65085f2`。B
 ## 2026-11-25 Asia/Taipei｜PLAYTEST-03｜新 GPT 交接與七項實測回饋
 
 文件-only 提案：新增 [PLAYTEST-03 Owner 驗收記錄](playtest/PLAYTEST-03-OWNER-REVIEW-20261125.md)、[分批修正與驗收](playtest/PLAYTEST-03-ACTION-PLAN-AND-ACCEPTANCE.md)、[新 GPT 接續入口](playtest/NEW-GPT-PLAYTEST-03-HANDOFF.md)。Owner 已可啟動遊戲，但資源生存 P0 未通過，建築視覺、教學面板、中央選單、角色派工/教學員 P1 未通過，人工存讀檔延後。須查真實試玩 ZIP 與 patch，歷史自動 3/3 不是本輪 Owner PASS。本次無遊戲修改、新 CI、合併或部署。G1 NO-GO。
+
+## 2026-11-29 Asia/Taipei｜PLAYTEST-04 整合檢查
+
+累積候選含平衡、三態選單、建築、角色、參謀與 BGM。完整回歸及人工判定依整合驗收紀錄。G1 NO-GO。 [版本與證據](playtest/PLAYTEST-04-INTEGRATED-REVIEW-01.md)。

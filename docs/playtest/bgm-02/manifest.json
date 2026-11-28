@@ -1,0 +1,204 @@
+{
+  "project": "LR-Anime",
+  "stage": "Full-length integration candidate",
+  "previewDecision": "OWNER_ACCEPTED",
+  "meter": "4/4",
+  "numpy": "2.3.5",
+  "tracks": [
+    {
+      "id": "BGM-01",
+      "title": {
+        "zh-TW": "最後的據點",
+        "en": "Last Refuge"
+      },
+      "scene": "menu",
+      "bpm": 68,
+      "key": "D minor",
+      "bars": 48,
+      "seconds": 169.411768707483,
+      "loop": {
+        "enabled": true,
+        "startSample": 0,
+        "endSampleExclusive": 7471059
+      },
+      "preview": false,
+      "sampleRateHz": 44100,
+      "channels": 2,
+      "peakDbFS": -6.31,
+      "rmsDbFS": -21.0,
+      "files": [
+        {
+          "path": "wav/BGM-01.wav",
+          "sha256": "a136bd9f4f28a748456c932c00b936827e0ffb195a6be5e9494613e6d35579ec",
+          "bytes": 29884280
+        },
+        {
+          "path": "ogg/BGM-01.ogg",
+          "sha256": "daa7352a29c79b55fb5c0213b898e1ca09a64f2eaaa2e4701306aa44b95438ff",
+          "bytes": 1773825
+        },
+        {
+          "path": "mp3/BGM-01.mp3",
+          "sha256": "b17968bae76314fe4c5db98a62680eaaf51bd763ffae5e08e0383095994c5c1f",
+          "bytes": 1438466
+        }
+      ]
+    },
+    {
+      "id": "BGM-02",
+      "title": {
+        "zh-TW": "重建之光",
+        "en": "Light of Rebuilding"
+      },
+      "scene": "day",
+      "bpm": 85,
+      "key": "F major",
+      "bars": 64,
+      "seconds": 180.705873015873,
+      "loop": {
+        "enabled": true,
+        "startSample": 0,
+        "endSampleExclusive": 7969129
+      },
+      "preview": false,
+      "sampleRateHz": 44100,
+      "channels": 2,
+      "peakDbFS": -6.15,
+      "rmsDbFS": -21.0,
+      "files": [
+        {
+          "path": "wav/BGM-02.wav",
+          "sha256": "bd35aec8f6b3cdb264c2b3b9c55e0091a37baf5b2be3cfe5ead825bc2690b7a1",
+          "bytes": 31876560
+        },
+        {
+          "path": "ogg/BGM-02.ogg",
+          "sha256": "66e1e5de027ad93e18837d30480067b180b38f3fe18d4eb5ec74c948d098d057",
+          "bytes": 2207171
+        },
+        {
+          "path": "mp3/BGM-02.mp3",
+          "sha256": "eecef74423a46a9dd20803bfdf5049944737035850e774a35060d13d0521719d",
+          "bytes": 2195830
+        }
+      ]
+    },
+    {
+      "id": "BGM-03",
+      "title": {
+        "zh-TW": "無聲長夜",
+        "en": "Silent Long Night"
+      },
+      "scene": "night",
+      "bpm": 60,
+      "key": "E minor",
+      "bars": 48,
+      "seconds": 192.0,
+      "loop": {
+        "enabled": true,
+        "startSample": 0,
+        "endSampleExclusive": 8467200
+      },
+      "preview": false,
+      "sampleRateHz": 44100,
+      "channels": 2,
+      "peakDbFS": -7.14,
+      "rmsDbFS": -21.0,
+      "files": [
+        {
+          "path": "wav/BGM-03.wav",
+          "sha256": "0f035c959332300feda5c7ffb902ab20fcacffa42d6a21bec7fd9ce30ed75e09",
+          "bytes": 33868844
+        },
+        {
+          "path": "ogg/BGM-03.ogg",
+          "sha256": "a8637faadb31835996d9fc1bcceb9da21d395023e5dfad519259e9a3ab8cbe2a",
+          "bytes": 1875224
+        },
+        {
+          "path": "mp3/BGM-03.mp3",
+          "sha256": "9ecf4b5fc6cb305099e33769c41049db95dfbd0f90da9df1392418270b67e01c",
+          "bytes": 1566691
+        }
+      ]
+    },
+    {
+      "id": "BGM-04",
+      "title": {
+        "zh-TW": "最後防線",
+        "en": "Last Line of Defense"
+      },
+      "scene": "raid",
+      "bpm": 125,
+      "key": "D minor",
+      "bars": 64,
+      "seconds": 122.88,
+      "loop": {
+        "enabled": true,
+        "startSample": 0,
+        "endSampleExclusive": 5419008
+      },
+      "preview": false,
+      "sampleRateHz": 44100,
+      "channels": 2,
+      "peakDbFS": -3.4,
+      "rmsDbFS": -18.0,
+      "files": [
+        {
+          "path": "wav/BGM-04.wav",
+          "sha256": "25cb961d8838aa09914dcf0bc7a126c664169a4c8ef5d759dc863dd98cd50f2a",
+          "bytes": 21676076
+        },
+        {
+          "path": "ogg/BGM-04.ogg",
+          "sha256": "d18e848c49069f8281f9d48c5c679c140bfa48683f406af6b11ec11cf30e0499",
+          "bytes": 2240856
+        },
+        {
+          "path": "mp3/BGM-04.mp3",
+          "sha256": "e67cb17100a8d18999fa7f480c0fe09f51a4146904c40c27a2393cb36a71b62c",
+          "bytes": 2340935
+        }
+      ]
+    },
+    {
+      "id": "BGM-05",
+      "title": {
+        "zh-TW": "黎明之約",
+        "en": "Promise at Dawn"
+      },
+      "scene": "dawn",
+      "bpm": 75,
+      "key": "D major",
+      "bars": 24,
+      "seconds": 76.8,
+      "loop": {
+        "enabled": false,
+        "startSample": 0,
+        "endSampleExclusive": 3386880
+      },
+      "preview": false,
+      "sampleRateHz": 44100,
+      "channels": 2,
+      "peakDbFS": -6.06,
+      "rmsDbFS": -21.22,
+      "files": [
+        {
+          "path": "wav/BGM-05.wav",
+          "sha256": "6e968ef545777eac8210a3dfa8162e1b5e0770b94d9baff7af19da9d4b09ea24",
+          "bytes": 13547564
+        },
+        {
+          "path": "ogg/BGM-05.ogg",
+          "sha256": "882cf24861e08bd4f0d5b69c7cc7f1b75cc1eec7fa1613fa36a5ef6ad5778309",
+          "bytes": 856943
+        },
+        {
+          "path": "mp3/BGM-05.mp3",
+          "sha256": "4557d204f30ba0798161b47e880f0efbf47d4ad0d74411c4fdbbbeef982718bc",
+          "bytes": 667144
+        }
+      ]
+    }
+  ]
+}
